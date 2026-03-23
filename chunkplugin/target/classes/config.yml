@@ -1,0 +1,35 @@
+database:
+  host: DB_ADDRESS
+  port: DB_PORT
+  name: DB_NAME
+  user: DB_USER
+  password: DB_PASS
+
+limits:
+  default: 12
+  member: 24
+
+messages:
+  prefix: "&8[&6Chunk&8] &r"
+  claimed: "&aClaimed this chunk!"
+  already-claimed-self: "&eYou already own this chunk."
+  already-claimed-other: "&cThis chunk is claimed by &e%player%&c."
+  unclaimed: "&aUnclaimed this chunk."
+  unclaim-all: "&aUnclaimed all your chunks."
+  not-claimed: "&cThis chunk is not claimed."
+  not-owner: "&cYou don't own this chunk."
+  trusted: "&aTrusted &e%player% &ain this chunk."
+  untrusted: "&aRemoved &e%player% &afrom this chunk."
+  already-trusted: "&e%player% &eis already trusted here."
+  not-trusted: "&e%player% &eis not trusted here."
+  player-not-found: "&cPlayer not found."
+  limit-reached: "&cYou've reached your chunk claim limit."
+  no-permission: "&cYou don't have permission to do that."
+  admin-unclaimed: "&aForce unclaimed all chunks for &e%player%&a."
+  admin-player-none: "&e%player% &ehas no claimed chunks."
+  protected: "&cThis chunk is claimed. You can't do that here."
+  chunk-info-owner: "&7Owner: &f%player%"
+  chunk-info-trusted: "&7Trusted: &f%players%"
+  chunk-info-none: "&7Trusted: &fNone"
+  chunk-info-unclaimed: "&7This chunk is unclaimed."
+  usage: "&cUsage: /chunk <claim|unclaim|unclaim all|trust <player>|untrust <player>|info|admin unclaim <player>>"

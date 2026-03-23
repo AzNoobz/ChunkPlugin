@@ -1,0 +1,25 @@
+name: ChunkPlugin
+version: '1.0.2'
+main: com.aznoobz.chunkplugin.ChunkPlugin
+api-version: '1.21'
+description: Chunk claiming for AzNoobz Network
+authors: [AzNoobz]
+
+commands:
+  chunk:
+    description: Chunk claiming commands
+    usage: /chunk <claim|unclaim|trust|untrust|info|admin>
+
+permissions:
+  chunkplugin.claim:
+    description: Allows using chunk commands
+    default: true
+  chunkplugin.chunks.default:
+    description: Allows claiming up to 12 chunks
+    default: true
+  chunkplugin.chunks.member:
+    description: Allows claiming up to 24 chunks
+    default: false
+  chunkplugin.admin:
+    description: Admin commands
+    default: op

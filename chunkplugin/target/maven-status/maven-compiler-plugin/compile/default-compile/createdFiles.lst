@@ -1,0 +1,10 @@
+com\aznoobz\chunkplugin\commands\ChunkCommand.class
+com\aznoobz\chunkplugin\managers\ClaimManager$TrustResult.class
+com\aznoobz\chunkplugin\listeners\ProtectionListener.class
+com\aznoobz\chunkplugin\ChunkPlugin.class
+com\aznoobz\chunkplugin\commands\ChunkCommand$1.class
+com\aznoobz\chunkplugin\managers\ClaimManager$ClaimResult.class
+com\aznoobz\chunkplugin\database\DatabaseManager.class
+com\aznoobz\chunkplugin\models\ClaimedChunk.class
+com\aznoobz\chunkplugin\managers\ClaimManager$UnclaimResult.class
+com\aznoobz\chunkplugin\managers\ClaimManager.class
